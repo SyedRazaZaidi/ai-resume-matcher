@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Python Developer",
+    "description": "We are looking for a Python Developer with experience in FastAPI, PostgreSQL, and AWS. Must know Docker and Kubernetes."
+  },
+  {
+    "id": 2,
+    "title": "Data Scientist",
+    "description": "Seeking a Data Scientist proficient in Python, Pandas, Scikit-Learn, and TensorFlow. Experience with NLP and SQL is a plus."
+  }
+]
